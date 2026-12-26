@@ -1,0 +1,20 @@
+{
+  "case_id": "CASE-001",
+  "owner_id": "owner-001",
+  "role": "case_agent",
+  "now": 1000.0,
+  "items": [
+    {
+      "key": "validated_order",
+      "value": "Order ORD-100 is in transit.",
+      "source": "fixture:order-service",
+      "created_at": 1000.0,
+      "expires_at": 1060.0,
+      "scope": "CASE-001",
+      "evidence_status": "verified",
+      "privacy": "internal",
+      "evidence_id": "fixture-order-001",
+      "subject": "order_status"
+    }
+  ]
+}

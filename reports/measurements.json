@@ -1,0 +1,36 @@
+{
+  "method": "deterministic synthetic run; fixed clock; no provider calls",
+  "normal_path": {
+    "memory_items": 4,
+    "memory_capacity": 4,
+    "writes": 4,
+    "rejections": 0,
+    "turns": 1,
+    "steps": 6,
+    "retries": 0,
+    "plan_revisions": 0,
+    "tool_calls": 1,
+    "output_chars": 25,
+    "simulated_seconds": 0.25,
+    "external_cost": 0
+  },
+  "unresolved_path": {
+    "turns": 1,
+    "steps": 6,
+    "tool_calls": 1,
+    "memory_items": 4,
+    "memory_capacity": 4,
+    "simulated_seconds": 0.25,
+    "terminal_status": "unresolved"
+  },
+  "limits": {
+    "max_turns": 5,
+    "max_steps": 10,
+    "max_retries": 1,
+    "max_plan_revisions": 1,
+    "max_tool_calls": 2,
+    "max_output_chars": 4000,
+    "max_simulated_seconds": 30
+  },
+  "note": "Counters are reproducible synthetic measurements, not production latency or cost benchmarks."
+}

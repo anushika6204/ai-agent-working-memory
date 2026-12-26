@@ -1,0 +1,44 @@
+{
+  "capacity": 3,
+  "count": 3,
+  "items": [
+    {
+      "key": "current_request",
+      "value": "[REDACTED]",
+      "source": "intake",
+      "created_at": 1000.0,
+      "expires_at": 1060.0,
+      "scope": "CASE-001",
+      "evidence_status": "proposal",
+      "privacy": "internal",
+      "evidence_id": null,
+      "subject": null
+    },
+    {
+      "key": "validated_order",
+      "value": "[REDACTED]",
+      "source": "fixture:order-service",
+      "created_at": 1000.0,
+      "expires_at": 1060.0,
+      "scope": "CASE-001",
+      "evidence_status": "verified",
+      "privacy": "internal",
+      "evidence_id": "fixture-order-001",
+      "subject": "order_status"
+    },
+    {
+      "key": "recent_tool_result",
+      "value": "[REDACTED]",
+      "source": "deterministic_tool:tracking",
+      "created_at": 1000.0,
+      "expires_at": 1060.0,
+      "scope": "CASE-001",
+      "evidence_status": "proposal",
+      "privacy": "internal",
+      "evidence_id": null,
+      "subject": null
+    }
+  ],
+  "write_count": 3,
+  "rejected_count": 0
+}

@@ -1,0 +1,15 @@
+{
+  "authorized_role": "case_agent",
+  "max_items": 5,
+  "max_item_chars": 1000,
+  "allow_private": false,
+  "budgets": {
+    "max_turns": 5,
+    "max_steps": 10,
+    "max_retries": 1,
+    "max_plan_revisions": 1,
+    "max_tool_calls": 2,
+    "max_output_chars": 4000,
+    "max_simulated_seconds": 30
+  }
+}

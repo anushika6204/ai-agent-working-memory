@@ -1,0 +1,146 @@
+{
+  "correlation_id": "case-demo-002",
+  "status": "unresolved",
+  "state_transitions": [
+    {
+      "from": "created",
+      "to": "running",
+      "reason": "case processing started",
+      "evidence_id": "ev-0000000001"
+    },
+    {
+      "from": "running",
+      "to": "unresolved",
+      "reason": "required customer detail remains unknown",
+      "evidence_id": "ev-0000000007"
+    }
+  ],
+  "events": [
+    {
+      "evidence_id": "ev-0000000001",
+      "correlation_id": "case-demo-002",
+      "event": "case_started",
+      "detail": {}
+    },
+    {
+      "evidence_id": "ev-0000000002",
+      "correlation_id": "case-demo-002",
+      "event": "budget_checked",
+      "detail": {
+        "max_turns": 5,
+        "max_steps": 10,
+        "max_tool_calls": 2,
+        "max_output_chars": 4000,
+        "max_simulated_seconds": 30.0
+      }
+    },
+    {
+      "evidence_id": "ev-0000000003",
+      "correlation_id": "case-demo-002",
+      "event": "request_received",
+      "detail": {}
+    },
+    {
+      "evidence_id": "ev-0000000004",
+      "correlation_id": "case-demo-002",
+      "event": "fact_validated",
+      "detail": {
+        "evidence_id": "fixture-order-001"
+      }
+    },
+    {
+      "evidence_id": "ev-0000000005",
+      "correlation_id": "case-demo-002",
+      "event": "tool_result_received",
+      "detail": {
+        "tool": "deterministic_status_adapter"
+      }
+    },
+    {
+      "evidence_id": "ev-0000000006",
+      "correlation_id": "case-demo-002",
+      "event": "pending_question",
+      "detail": {
+        "question": "Confirm delivery address if rerouting is requested."
+      }
+    },
+    {
+      "evidence_id": "ev-0000000007",
+      "correlation_id": "case-demo-002",
+      "event": "terminal_decision",
+      "detail": {
+        "status": "unresolved"
+      }
+    }
+  ],
+  "memory": {
+    "capacity": 4,
+    "count": 4,
+    "items": [
+      {
+        "key": "current_request",
+        "value": "[REDACTED]",
+        "source": "intake",
+        "created_at": 1000.0,
+        "expires_at": 1060.0,
+        "scope": "CASE-001",
+        "evidence_status": "proposal",
+        "privacy": "internal",
+        "evidence_id": null,
+        "subject": null
+      },
+      {
+        "key": "validated_order",
+        "value": "[REDACTED]",
+        "source": "fixture:order-service",
+        "created_at": 1000.0,
+        "expires_at": 1060.0,
+        "scope": "CASE-001",
+        "evidence_status": "verified",
+        "privacy": "internal",
+        "evidence_id": "fixture-order-001",
+        "subject": "order_status"
+      },
+      {
+        "key": "recent_tool_result",
+        "value": "[REDACTED]",
+        "source": "deterministic_tool:tracking",
+        "created_at": 1000.0,
+        "expires_at": 1060.0,
+        "scope": "CASE-001",
+        "evidence_status": "proposal",
+        "privacy": "internal",
+        "evidence_id": null,
+        "subject": null
+      },
+      {
+        "key": "pending_question",
+        "value": "[REDACTED]",
+        "source": "agent:open_question",
+        "created_at": 1000.0,
+        "expires_at": 1060.0,
+        "scope": "CASE-001",
+        "evidence_status": "proposal",
+        "privacy": "internal",
+        "evidence_id": null,
+        "subject": null
+      }
+    ],
+    "write_count": 4,
+    "rejected_count": 0
+  },
+  "metrics": {
+    "memory_items": 4,
+    "memory_capacity": 4,
+    "writes": 4,
+    "rejections": 0,
+    "turns": 1,
+    "steps": 6,
+    "retries": 0,
+    "plan_revisions": 0,
+    "tool_calls": 1,
+    "output_chars": 62,
+    "simulated_seconds": 0.25,
+    "external_cost": 0
+  }
+}
