@@ -143,3 +143,14 @@ Measurements use deterministic counters and a simulated clock; they are not clai
 ## Recovery
 
 Do not infer missing facts from memory. For `UNRESOLVED`, request the missing information. For `BLOCKED`, correct authorization or policy configuration. For `TIMED_OUT`, stop the current operation and start a new bounded attempt if authorized. For `FAILED`, inspect the redacted trace and correct the cause before retrying. Never bypass the write boundary.
+
+
+## Interactive web interface
+
+A Streamlit dashboard is available in app.py with tabs for system overview, deterministic case execution, redacted memory inspection, policy and budget viewing, evidence and trace inspection/download, and requirement-to-test coverage. Run locally with:
+
+    python -m pip install -r requirements.txt
+    python -m pip install -e .
+    streamlit run app.py
+
+The dashboard calls the same deterministic run_case() implementation as the CLI. It does not add persistence, multi-user isolation, live model integrations, or external tool providers. Memory and run history are session-local and are lost when the process/session restarts.
